@@ -1,0 +1,1 @@
+"""GameSight Analytics – monitoring package."""

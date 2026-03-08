@@ -1,0 +1,57 @@
+# ============================================
+# GameSight Analytics - Python Dependencies
+# Python 3.13 Compatible
+# ============================================
+
+# --- Build Tools ---
+setuptools
+
+# --- Data Ingestion ---
+kafka-python
+confluent-kafka
+twitchAPI
+praw
+google-api-python-client
+requests
+
+# --- Data Processing ---
+pyspark==3.5.3
+delta-spark==3.2.1
+
+# --- Data Storage ---
+deltalake==0.18.0
+pyarrow>=23.0.0,<24.0.0
+pandas
+
+# --- Sentiment Analysis / NLP ---
+vaderSentiment
+textblob
+nltk
+
+# --- Machine Learning ---
+scikit-learn
+xgboost
+numpy
+matplotlib
+seaborn
+
+# --- Dashboard / Serving ---
+streamlit
+plotly
+fastapi
+uvicorn
+
+# --- Orchestration ---
+apache-airflow
+
+# --- Monitoring & Logging ---
+prometheus-client
+python-json-logger
+
+# --- Governance & Quality ---
+great-expectations
+
+# --- Utilities ---
+python-dotenv
+pyyaml
+schedule
